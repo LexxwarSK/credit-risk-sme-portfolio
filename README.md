@@ -2,6 +2,8 @@
 
 Expected loss, stress testing, concentration and Basel IRB capital for a portfolio of 200 corporate/SME loans of a hypothetical Polish bank.
 
+**Live dashboard: https://credit-risk-sme-portfolio.streamlit.app**
+
 **Deliverables**
 - `Credit_Risk_Loan_Portfolio.xlsx`: Excel model with live formulas (change an assumption and everything recalculates)
 - `app.py`: interactive Streamlit dashboard built on the same model
