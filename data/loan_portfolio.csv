@@ -1,0 +1,201 @@
+Loan ID,Borrower,Sector,Region,Product,Rating,Collateral,Limit (PLN),Drawn (PLN),Maturity (yrs)
+L0001,Borrower 001,Manufacturing,Wielkopolskie,Term loan,R1,Real estate,4730000.0,4334000.0,6
+L0002,Borrower 002,Transport & Logistics,Mazowieckie,Overdraft,R5,Unsecured,2340000.0,1467000.0,1
+L0003,Borrower 003,IT & Services,Slaskie,Term loan,R4,Equipment,630000.0,511000.0,7
+L0004,Borrower 004,Transport & Logistics,Mazowieckie,Term loan,R5,Real estate,1230000.0,1031000.0,3
+L0005,Borrower 005,Retail & Wholesale,Lodzkie,Revolving line,R3,Equipment,5760000.0,5000000.0,2
+L0006,Borrower 006,Construction,Other,Revolving line,R4,Real estate,6010000.0,2746000.0,1
+L0007,Borrower 007,Real Estate,Wielkopolskie,Revolving line,R5,Real estate,1110000.0,747000.0,3
+L0008,Borrower 008,Construction,Slaskie,Term loan,R6,Real estate,1290000.0,1072000.0,7
+L0009,Borrower 009,IT & Services,Slaskie,Term loan,R5,Unsecured,10910000.0,10494000.0,4
+L0010,Borrower 010,Manufacturing,Malopolskie,Term loan,R2,Unsecured,9110000.0,6984000.0,3
+L0011,Borrower 011,Energy,Wielkopolskie,Overdraft,R2,Receivables,1400000.0,432000.0,1
+L0012,Borrower 012,Transport & Logistics,Slaskie,Term loan,R6,Receivables,11520000.0,9177000.0,6
+L0013,Borrower 013,Real Estate,Lodzkie,Term loan,R4,Real estate,730000.0,668000.0,5
+L0014,Borrower 014,Transport & Logistics,Slaskie,Term loan,R5,Real estate,410000.0,380000.0,5
+L0015,Borrower 015,Transport & Logistics,Malopolskie,Term loan,R4,Real estate,880000.0,830000.0,4
+L0016,Borrower 016,Transport & Logistics,Malopolskie,Term loan,R4,Real estate,4190000.0,2569000.0,5
+L0017,Borrower 017,Real Estate,Mazowieckie,Revolving line,R4,Real estate,2430000.0,1247000.0,3
+L0018,Borrower 018,Retail & Wholesale,Mazowieckie,Revolving line,R4,Unsecured,1580000.0,1003000.0,1
+L0019,Borrower 019,Agriculture,Dolnoslaskie,Term loan,R4,Real estate,1890000.0,1676000.0,7
+L0020,Borrower 020,Transport & Logistics,Wielkopolskie,Term loan,R3,Real estate,5830000.0,5745000.0,7
+L0021,Borrower 021,Manufacturing,Malopolskie,Term loan,R2,Real estate,3110000.0,2263000.0,2
+L0022,Borrower 022,Transport & Logistics,Mazowieckie,Term loan,R4,Equipment,1970000.0,1780000.0,5
+L0023,Borrower 023,Construction,Mazowieckie,Term loan,R4,Real estate,4110000.0,4053000.0,5
+L0024,Borrower 024,Construction,Mazowieckie,Revolving line,R7,Real estate,5500000.0,4740000.0,1
+L0025,Borrower 025,IT & Services,Mazowieckie,Term loan,R4,Unsecured,9200000.0,8165000.0,3
+L0026,Borrower 026,Retail & Wholesale,Wielkopolskie,Term loan,R6,Real estate,4710000.0,3432000.0,7
+L0027,Borrower 027,Real Estate,Slaskie,Revolving line,R5,Real estate,100000.0,76000.0,3
+L0028,Borrower 028,Retail & Wholesale,Dolnoslaskie,Revolving line,R4,Unsecured,570000.0,244000.0,2
+L0029,Borrower 029,Energy,Mazowieckie,Term loan,R3,Real estate,3770000.0,2294000.0,2
+L0030,Borrower 030,Energy,Wielkopolskie,Term loan,R3,Equipment,4720000.0,4035000.0,3
+L0031,Borrower 031,Construction,Malopolskie,Overdraft,R3,Receivables,1260000.0,908000.0,1
+L0032,Borrower 032,Retail & Wholesale,Lodzkie,Term loan,R2,Equipment,540000.0,388000.0,6
+L0033,Borrower 033,Construction,Pomorskie,Overdraft,R4,Receivables,810000.0,159000.0,1
+L0034,Borrower 034,Real Estate,Mazowieckie,Term loan,R6,Real estate,740000.0,492000.0,6
+L0035,Borrower 035,Manufacturing,Other,Revolving line,R6,Equipment,6660000.0,5730000.0,2
+L0036,Borrower 036,Hospitality,Slaskie,Revolving line,R3,Equipment,3580000.0,1505000.0,3
+L0037,Borrower 037,Manufacturing,Lodzkie,Term loan,R4,Equipment,5750000.0,5749000.0,6
+L0038,Borrower 038,Transport & Logistics,Mazowieckie,Term loan,R2,Real estate,4830000.0,4358000.0,6
+L0039,Borrower 039,Manufacturing,Dolnoslaskie,Overdraft,R4,Unsecured,4980000.0,3927000.0,1
+L0040,Borrower 040,IT & Services,Malopolskie,Overdraft,R3,Unsecured,6530000.0,4065000.0,1
+L0041,Borrower 041,Manufacturing,Mazowieckie,Revolving line,R4,Equipment,26490000.0,13283000.0,3
+L0042,Borrower 042,Manufacturing,Malopolskie,Term loan,R3,Real estate,990000.0,614000.0,2
+L0043,Borrower 043,IT & Services,Slaskie,Overdraft,R4,Unsecured,5590000.0,2123000.0,1
+L0044,Borrower 044,Manufacturing,Mazowieckie,Revolving line,R5,Receivables,2670000.0,1933000.0,3
+L0045,Borrower 045,Retail & Wholesale,Slaskie,Revolving line,R3,Equipment,990000.0,821000.0,2
+L0046,Borrower 046,Transport & Logistics,Dolnoslaskie,Revolving line,R4,Unsecured,1370000.0,1201000.0,3
+L0047,Borrower 047,Energy,Mazowieckie,Revolving line,R3,Real estate,2090000.0,1291000.0,3
+L0048,Borrower 048,Manufacturing,Pomorskie,Revolving line,R4,Receivables,720000.0,394000.0,2
+L0049,Borrower 049,Retail & Wholesale,Slaskie,Revolving line,R3,Receivables,3900000.0,1561000.0,1
+L0050,Borrower 050,IT & Services,Other,Overdraft,R3,Receivables,6930000.0,5514000.0,1
+L0051,Borrower 051,Construction,Mazowieckie,Term loan,R5,Equipment,830000.0,546000.0,3
+L0052,Borrower 052,Retail & Wholesale,Wielkopolskie,Revolving line,R3,Equipment,7010000.0,2307000.0,3
+L0053,Borrower 053,Retail & Wholesale,Mazowieckie,Revolving line,R3,Equipment,1620000.0,1222000.0,1
+L0054,Borrower 054,Construction,Wielkopolskie,Term loan,R5,Receivables,6100000.0,5168000.0,4
+L0055,Borrower 055,Retail & Wholesale,Mazowieckie,Term loan,R4,Receivables,1370000.0,1185000.0,3
+L0056,Borrower 056,Manufacturing,Dolnoslaskie,Overdraft,R2,Receivables,4590000.0,2674000.0,1
+L0057,Borrower 057,Manufacturing,Pomorskie,Term loan,R2,Equipment,820000.0,494000.0,3
+L0058,Borrower 058,Transport & Logistics,Pomorskie,Term loan,R5,Unsecured,1150000.0,717000.0,2
+L0059,Borrower 059,Transport & Logistics,Mazowieckie,Overdraft,R6,Unsecured,4090000.0,1272000.0,1
+L0060,Borrower 060,Construction,Dolnoslaskie,Revolving line,R6,Real estate,1240000.0,588000.0,3
+L0061,Borrower 061,Agriculture,Mazowieckie,Revolving line,R5,Receivables,10880000.0,3849000.0,3
+L0062,Borrower 062,Retail & Wholesale,Mazowieckie,Revolving line,R4,Unsecured,1060000.0,379000.0,1
+L0063,Borrower 063,Real Estate,Other,Term loan,R4,Real estate,2980000.0,2286000.0,3
+L0064,Borrower 064,Manufacturing,Malopolskie,Revolving line,R3,Real estate,930000.0,768000.0,3
+L0065,Borrower 065,IT & Services,Pomorskie,Term loan,R3,Real estate,1380000.0,955000.0,3
+L0066,Borrower 066,Real Estate,Mazowieckie,Term loan,R6,Real estate,250000.0,234000.0,4
+L0067,Borrower 067,Manufacturing,Wielkopolskie,Revolving line,R4,Equipment,7310000.0,5812000.0,1
+L0068,Borrower 068,Retail & Wholesale,Mazowieckie,Overdraft,R5,Receivables,2960000.0,2148000.0,1
+L0069,Borrower 069,Manufacturing,Mazowieckie,Term loan,R3,Equipment,1190000.0,1094000.0,6
+L0070,Borrower 070,Real Estate,Other,Revolving line,R5,Real estate,110000.0,66000.0,1
+L0071,Borrower 071,Real Estate,Mazowieckie,Overdraft,R6,Real estate,840000.0,429000.0,1
+L0072,Borrower 072,Construction,Dolnoslaskie,Overdraft,R6,Unsecured,4600000.0,3473000.0,1
+L0073,Borrower 073,Energy,Mazowieckie,Revolving line,R4,Real estate,4600000.0,2871000.0,2
+L0074,Borrower 074,Agriculture,Wielkopolskie,Revolving line,R4,Equipment,1720000.0,611000.0,3
+L0075,Borrower 075,Manufacturing,Malopolskie,Overdraft,R3,Unsecured,2590000.0,444000.0,1
+L0076,Borrower 076,IT & Services,Wielkopolskie,Revolving line,R2,Equipment,1650000.0,993000.0,3
+L0077,Borrower 077,Energy,Malopolskie,Revolving line,R2,Receivables,6250000.0,3691000.0,1
+L0078,Borrower 078,Transport & Logistics,Other,Overdraft,R2,Receivables,2380000.0,1217000.0,1
+L0079,Borrower 079,Retail & Wholesale,Slaskie,Term loan,R3,Real estate,1310000.0,1142000.0,7
+L0080,Borrower 080,Manufacturing,Wielkopolskie,Revolving line,R4,Equipment,2740000.0,2240000.0,1
+L0081,Borrower 081,Construction,Wielkopolskie,Term loan,R6,Receivables,3320000.0,2185000.0,3
+L0082,Borrower 082,Construction,Other,Revolving line,R3,Unsecured,2400000.0,1450000.0,3
+L0083,Borrower 083,Real Estate,Other,Revolving line,R2,Real estate,3150000.0,2659000.0,2
+L0084,Borrower 084,Manufacturing,Pomorskie,Overdraft,R3,Unsecured,7620000.0,3182000.0,1
+L0085,Borrower 085,Retail & Wholesale,Mazowieckie,Term loan,R5,Receivables,1610000.0,1426000.0,3
+L0086,Borrower 086,Hospitality,Malopolskie,Revolving line,R4,Unsecured,2470000.0,1642000.0,1
+L0087,Borrower 087,Energy,Dolnoslaskie,Term loan,R3,Real estate,26180000.0,24192000.0,6
+L0088,Borrower 088,Manufacturing,Mazowieckie,Overdraft,R4,Receivables,2080000.0,1358000.0,1
+L0089,Borrower 089,IT & Services,Other,Term loan,R3,Unsecured,4290000.0,2965000.0,4
+L0090,Borrower 090,Energy,Other,Revolving line,R3,Unsecured,1170000.0,725000.0,1
+L0091,Borrower 091,Manufacturing,Mazowieckie,Overdraft,R4,Unsecured,2080000.0,1664000.0,1
+L0092,Borrower 092,IT & Services,Wielkopolskie,Term loan,R3,Real estate,580000.0,435000.0,3
+L0093,Borrower 093,Manufacturing,Mazowieckie,Revolving line,R1,Unsecured,3260000.0,2036000.0,3
+L0094,Borrower 094,Construction,Wielkopolskie,Term loan,R5,Equipment,910000.0,829000.0,6
+L0095,Borrower 095,Agriculture,Lodzkie,Revolving line,R4,Real estate,460000.0,334000.0,1
+L0096,Borrower 096,Hospitality,Slaskie,Term loan,R4,Equipment,1860000.0,1546000.0,4
+L0097,Borrower 097,Construction,Mazowieckie,Term loan,R7,Receivables,3670000.0,2249000.0,2
+L0098,Borrower 098,Transport & Logistics,Dolnoslaskie,Overdraft,R3,Unsecured,4150000.0,3151000.0,1
+L0099,Borrower 099,Agriculture,Pomorskie,Revolving line,R4,Equipment,7890000.0,4862000.0,2
+L0100,Borrower 100,Transport & Logistics,Wielkopolskie,Term loan,R4,Unsecured,1450000.0,1037000.0,7
+L0101,Borrower 101,Retail & Wholesale,Pomorskie,Revolving line,R6,Equipment,6450000.0,4350000.0,3
+L0102,Borrower 102,IT & Services,Mazowieckie,Overdraft,R3,Unsecured,1210000.0,257000.0,1
+L0103,Borrower 103,Retail & Wholesale,Mazowieckie,Revolving line,R3,Unsecured,18020000.0,14927000.0,2
+L0104,Borrower 104,Energy,Slaskie,Overdraft,R3,Unsecured,1810000.0,486000.0,1
+L0105,Borrower 105,Manufacturing,Wielkopolskie,Revolving line,R4,Real estate,880000.0,521000.0,3
+L0106,Borrower 106,Real Estate,Dolnoslaskie,Revolving line,R5,Real estate,16850000.0,11520000.0,3
+L0107,Borrower 107,IT & Services,Wielkopolskie,Revolving line,R4,Real estate,860000.0,764000.0,3
+L0108,Borrower 108,Real Estate,Mazowieckie,Term loan,R6,Real estate,900000.0,900000.0,4
+L0109,Borrower 109,Construction,Pomorskie,Term loan,R7,Receivables,1890000.0,1660000.0,6
+L0110,Borrower 110,Construction,Mazowieckie,Revolving line,R3,Real estate,10240000.0,8615000.0,3
+L0111,Borrower 111,IT & Services,Other,Term loan,R4,Unsecured,2010000.0,1831000.0,7
+L0112,Borrower 112,Retail & Wholesale,Other,Revolving line,R5,Equipment,1980000.0,1494000.0,1
+L0113,Borrower 113,Retail & Wholesale,Wielkopolskie,Term loan,R4,Equipment,6550000.0,5114000.0,2
+L0114,Borrower 114,Retail & Wholesale,Mazowieckie,Overdraft,R3,Unsecured,2640000.0,1462000.0,1
+L0115,Borrower 115,Real Estate,Slaskie,Term loan,R3,Real estate,4230000.0,4046000.0,3
+L0116,Borrower 116,Construction,Pomorskie,Revolving line,R3,Real estate,7860000.0,4386000.0,2
+L0117,Borrower 117,Construction,Wielkopolskie,Revolving line,R4,Receivables,6410000.0,3394000.0,1
+L0118,Borrower 118,Manufacturing,Wielkopolskie,Term loan,R1,Real estate,3750000.0,2473000.0,5
+L0119,Borrower 119,Real Estate,Pomorskie,Revolving line,R1,Real estate,1290000.0,835000.0,3
+L0120,Borrower 120,Manufacturing,Pomorskie,Term loan,R5,Unsecured,4780000.0,4169000.0,5
+L0121,Borrower 121,IT & Services,Mazowieckie,Term loan,R4,Equipment,16090000.0,14280000.0,5
+L0122,Borrower 122,Transport & Logistics,Malopolskie,Revolving line,R6,Receivables,6040000.0,5405000.0,2
+L0123,Borrower 123,Transport & Logistics,Pomorskie,Overdraft,R4,Receivables,3620000.0,1298000.0,1
+L0124,Borrower 124,Hospitality,Mazowieckie,Term loan,R5,Receivables,28430000.0,18552000.0,6
+L0125,Borrower 125,Construction,Slaskie,Term loan,R4,Receivables,11870000.0,9932000.0,3
+L0126,Borrower 126,Construction,Slaskie,Overdraft,R5,Receivables,10380000.0,5989000.0,1
+L0127,Borrower 127,Retail & Wholesale,Wielkopolskie,Term loan,R5,Real estate,990000.0,687000.0,6
+L0128,Borrower 128,Agriculture,Slaskie,Term loan,R1,Unsecured,4120000.0,3534000.0,7
+L0129,Borrower 129,Transport & Logistics,Mazowieckie,Term loan,R3,Real estate,440000.0,292000.0,7
+L0130,Borrower 130,Construction,Mazowieckie,Revolving line,R4,Receivables,1840000.0,650000.0,3
+L0131,Borrower 131,Hospitality,Mazowieckie,Revolving line,R5,Unsecured,1460000.0,473000.0,3
+L0132,Borrower 132,Agriculture,Slaskie,Overdraft,R3,Unsecured,2490000.0,821000.0,1
+L0133,Borrower 133,IT & Services,Mazowieckie,Term loan,R3,Real estate,740000.0,537000.0,2
+L0134,Borrower 134,Transport & Logistics,Other,Revolving line,R4,Real estate,190000.0,86000.0,3
+L0135,Borrower 135,Hospitality,Other,Term loan,R4,Receivables,5460000.0,5018000.0,6
+L0136,Borrower 136,Manufacturing,Wielkopolskie,Term loan,R3,Receivables,8900000.0,8200000.0,3
+L0137,Borrower 137,Real Estate,Dolnoslaskie,Overdraft,R5,Real estate,4020000.0,2722000.0,1
+L0138,Borrower 138,Manufacturing,Dolnoslaskie,Term loan,R5,Equipment,2420000.0,1833000.0,2
+L0139,Borrower 139,Transport & Logistics,Mazowieckie,Overdraft,R2,Receivables,2010000.0,1386000.0,1
+L0140,Borrower 140,Real Estate,Mazowieckie,Revolving line,R2,Real estate,1020000.0,912000.0,3
+L0141,Borrower 141,Retail & Wholesale,Wielkopolskie,Revolving line,R4,Real estate,290000.0,228000.0,3
+L0142,Borrower 142,Manufacturing,Wielkopolskie,Overdraft,R4,Unsecured,770000.0,381000.0,1
+L0143,Borrower 143,Energy,Slaskie,Term loan,R3,Equipment,670000.0,642000.0,5
+L0144,Borrower 144,Energy,Wielkopolskie,Term loan,R2,Real estate,1460000.0,1279000.0,2
+L0145,Borrower 145,Construction,Pomorskie,Revolving line,R6,Equipment,3590000.0,2556000.0,2
+L0146,Borrower 146,Manufacturing,Mazowieckie,Term loan,R5,Unsecured,1100000.0,744000.0,7
+L0147,Borrower 147,Construction,Mazowieckie,Term loan,R4,Equipment,6000000.0,3951000.0,4
+L0148,Borrower 148,Real Estate,Mazowieckie,Revolving line,R3,Real estate,690000.0,330000.0,3
+L0149,Borrower 149,Manufacturing,Dolnoslaskie,Term loan,R5,Real estate,2540000.0,1821000.0,6
+L0150,Borrower 150,IT & Services,Mazowieckie,Term loan,R4,Real estate,1400000.0,1269000.0,3
+L0151,Borrower 151,Energy,Pomorskie,Term loan,R4,Unsecured,2100000.0,1760000.0,6
+L0152,Borrower 152,Energy,Slaskie,Revolving line,R4,Equipment,3820000.0,1498000.0,1
+L0153,Borrower 153,Real Estate,Dolnoslaskie,Term loan,R5,Real estate,2120000.0,1446000.0,7
+L0154,Borrower 154,Manufacturing,Slaskie,Revolving line,R3,Unsecured,650000.0,530000.0,1
+L0155,Borrower 155,Real Estate,Pomorskie,Term loan,R3,Real estate,10320000.0,9034000.0,6
+L0156,Borrower 156,Retail & Wholesale,Mazowieckie,Overdraft,R4,Unsecured,2830000.0,1757000.0,1
+L0157,Borrower 157,Construction,Malopolskie,Revolving line,R5,Receivables,6840000.0,4833000.0,2
+L0158,Borrower 158,Hospitality,Dolnoslaskie,Term loan,R3,Real estate,5100000.0,3111000.0,5
+L0159,Borrower 159,Manufacturing,Mazowieckie,Term loan,R3,Unsecured,4990000.0,3647000.0,4
+L0160,Borrower 160,Manufacturing,Wielkopolskie,Revolving line,R3,Real estate,710000.0,379000.0,3
+L0161,Borrower 161,IT & Services,Slaskie,Term loan,R2,Equipment,2610000.0,2344000.0,5
+L0162,Borrower 162,Real Estate,Wielkopolskie,Revolving line,R4,Real estate,3900000.0,2038000.0,2
+L0163,Borrower 163,Agriculture,Mazowieckie,Revolving line,R4,Real estate,2780000.0,1333000.0,2
+L0164,Borrower 164,Manufacturing,Malopolskie,Overdraft,R3,Unsecured,1650000.0,421000.0,1
+L0165,Borrower 165,Manufacturing,Dolnoslaskie,Revolving line,R4,Real estate,610000.0,545000.0,2
+L0166,Borrower 166,Manufacturing,Mazowieckie,Term loan,R3,Real estate,2140000.0,1547000.0,5
+L0167,Borrower 167,IT & Services,Pomorskie,Revolving line,R4,Receivables,4100000.0,3008000.0,1
+L0168,Borrower 168,Manufacturing,Wielkopolskie,Term loan,R6,Real estate,1670000.0,1263000.0,2
+L0169,Borrower 169,Real Estate,Mazowieckie,Revolving line,R5,Real estate,3510000.0,2767000.0,3
+L0170,Borrower 170,Real Estate,Other,Term loan,R4,Real estate,170000.0,127000.0,7
+L0171,Borrower 171,Agriculture,Wielkopolskie,Overdraft,R3,Unsecured,1850000.0,351000.0,1
+L0172,Borrower 172,Real Estate,Malopolskie,Revolving line,R4,Real estate,7430000.0,5281000.0,2
+L0173,Borrower 173,Construction,Mazowieckie,Revolving line,R6,Real estate,4000000.0,3143000.0,1
+L0174,Borrower 174,Transport & Logistics,Mazowieckie,Term loan,R4,Real estate,870000.0,770000.0,3
+L0175,Borrower 175,Manufacturing,Wielkopolskie,Revolving line,R4,Receivables,2430000.0,1283000.0,1
+L0176,Borrower 176,Real Estate,Dolnoslaskie,Revolving line,R4,Real estate,9910000.0,4970000.0,2
+L0177,Borrower 177,Construction,Mazowieckie,Revolving line,R5,Receivables,920000.0,702000.0,1
+L0178,Borrower 178,Hospitality,Lodzkie,Overdraft,R5,Unsecured,3940000.0,3107000.0,1
+L0179,Borrower 179,Construction,Mazowieckie,Term loan,R5,Real estate,1060000.0,1058000.0,3
+L0180,Borrower 180,Transport & Logistics,Lodzkie,Overdraft,R3,Receivables,680000.0,507000.0,1
+L0181,Borrower 181,Energy,Mazowieckie,Overdraft,R2,Unsecured,820000.0,168000.0,1
+L0182,Borrower 182,Real Estate,Mazowieckie,Revolving line,R4,Real estate,1120000.0,771000.0,2
+L0183,Borrower 183,Retail & Wholesale,Wielkopolskie,Revolving line,R4,Real estate,2040000.0,927000.0,2
+L0184,Borrower 184,Construction,Slaskie,Revolving line,R4,Real estate,3090000.0,1198000.0,1
+L0185,Borrower 185,Retail & Wholesale,Mazowieckie,Term loan,R4,Equipment,1190000.0,835000.0,7
+L0186,Borrower 186,Construction,Pomorskie,Revolving line,R5,Unsecured,23550000.0,7959000.0,3
+L0187,Borrower 187,Transport & Logistics,Other,Term loan,R3,Receivables,1690000.0,1227000.0,7
+L0188,Borrower 188,Retail & Wholesale,Wielkopolskie,Revolving line,R2,Real estate,2920000.0,2154000.0,3
+L0189,Borrower 189,Manufacturing,Malopolskie,Overdraft,R3,Unsecured,910000.0,383000.0,1
+L0190,Borrower 190,Retail & Wholesale,Dolnoslaskie,Revolving line,R4,Real estate,9430000.0,6520000.0,1
+L0191,Borrower 191,Energy,Dolnoslaskie,Revolving line,R1,Receivables,7380000.0,5796000.0,1
+L0192,Borrower 192,IT & Services,Dolnoslaskie,Term loan,R2,Equipment,1240000.0,886000.0,2
+L0193,Borrower 193,Retail & Wholesale,Mazowieckie,Term loan,R6,Real estate,5860000.0,5026000.0,3
+L0194,Borrower 194,Construction,Malopolskie,Term loan,R6,Unsecured,980000.0,772000.0,3
+L0195,Borrower 195,Real Estate,Other,Overdraft,R4,Real estate,5210000.0,3787000.0,1
+L0196,Borrower 196,Manufacturing,Lodzkie,Term loan,R3,Real estate,2890000.0,2300000.0,6
+L0197,Borrower 197,Construction,Mazowieckie,Term loan,R3,Receivables,510000.0,490000.0,2
+L0198,Borrower 198,Hospitality,Wielkopolskie,Revolving line,R6,Equipment,500000.0,360000.0,2
+L0199,Borrower 199,Manufacturing,Mazowieckie,Term loan,R5,Equipment,5540000.0,4286000.0,3
+L0200,Borrower 200,Manufacturing,Dolnoslaskie,Revolving line,R4,Real estate,18920000.0,5976000.0,1
